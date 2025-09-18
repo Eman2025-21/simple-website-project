@@ -1,0 +1,22 @@
+
+## Step 5: Create .gitignore
+
+```gitignore
+# Ignore temporary files
+temp.txt
+
+# Ignore log files
+*.log
+
+# Ignore Node.js modules
+node_modules/
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
